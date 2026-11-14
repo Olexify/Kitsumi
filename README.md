@@ -70,11 +70,15 @@ Because some subtitle files have perfect translation, perfect timing, and the vi
 
 ### 🔍 Find subtitles without leaving the video
 
-| 🦊 Jimaku | 🌐 OpenSubtitles | 📥 SubDL | 🎌 Kitsunekko |
-| :---: | :---: | :---: | :---: |
-| Anime · 🇯🇵 JP | Movies & anime · 🌍 | Large database · 🌍 | Anime · 🇯🇵 JP |
+| 🦊 Jimaku | 🌐 OpenSubtitles | 📥 SubDL | 🎌 Kitsunekko | 🗄️ Kitsumi Vault |
+| :---: | :---: | :---: | :---: | :---: |
+| Anime · 🇯🇵 JP | Movies & anime · 🌍 | Large database · 🌍 | Anime · 🇯🇵 JP | Shared by Kitsumi users · 🌍 |
 
 No more `anime → Google → random subtitle site → popup → popup → wrong episode → wrong format → why am I here`. **Side quest: skipped.**
+
+**🗄️ [Kitsumi Vault](https://vault.kitsumi.org)** is the community's own subtitle library: find a show, download its `.srt` / `.ass`, or share subtitles you made or timed, in any language. Switch it on in Kitsumi (Settings → Subtitle providers) and its subtitles load by themselves while you watch. Reading needs no account; sharing takes an email code.
+
+**🎧 Cleaner YouTube captions.** Auto-captions love `[Music]`, `[Applause]` and `[笑い]`. Kitsumi hides them by default, so the line reads cleanly and the sentence you mine doesn't carry them. Long auto-caption lines can also be cut at the speaker's pauses, so you read along instead of ahead.
 
 ---
 
@@ -96,11 +100,15 @@ Every subtitle line becomes an interactive dictionary: readings with furigana, d
 
 **🌐 Everything else runs on Yomitan-format dictionaries** - the ecosystem Yomitan users already have. 46 languages ship with a ready-to-install catalog; the few long-tail languages with no Yomitan dictionary yet are labelled as such, so you're never left guessing.
 
-**📚 Bring your own:** `.tsv`, Yomitan `.json`, Yomitan `.zip`. Personal word lists, anime terminology, domain glossaries - Kitsumi would like to meet your dictionary.
+**📚 Bring your own:** `.tsv`, Yomitan `.json`, Yomitan `.zip` - several at once. Personal word lists, anime terminology, domain glossaries - Kitsumi would like to meet your dictionary.
+
+**Moving from Yomitan?** Export your dictionary collection in Yomitan and open that one file in Kitsumi: every dictionary inside comes over in one go - formatting, pictures, frequency and pitch-accent dictionaries included. No converting, no re-downloading.
 
 ### ✦ Explain this line
 
 Lost the whole sentence, not just one word? Hover the subtitle and click the small star in its corner. The video pauses and a glass panel opens with the line's translation and **every word in it**, in order - reading, dictionary form, meanings, and grammar notes for the particles and endings. Click any word for its full entry. Click the star again and you're back in the episode.
+
+The translation comes from MyMemory's free tier by default. Hit its daily limit? Enter your email in Dict → Keys for a higher one (no sign-up), or add a free DeepL API key for 500 000 characters a month - you choose which goes first. Press ▶ in the panel and it follows the video, explaining each new line. Japanese lines get furigana.
 
 ---
 
@@ -132,10 +140,10 @@ AI is **opt-in and dormant** until you paste your own key. No key, no AI, no qui
 
 | Service | What it does | Setup |
 | :--- | :--- | :--- |
-| Groq | Cleaner definitions & example sentences | Your own API key |
+| Groq · OpenAI · Google Gemini · OpenRouter | Card fields written for you (definitions, examples, notes - your prompts), the *Speak it* drill | Your own API key, any one of them |
 | WaveSpeed | Generated scene imagery for cards | Your own API key |
 
-**📚 Articles Reader** brings the same hover dictionary to ordinary web pages - news, Wikipedia, docs, blogs, or that Japanese site you should not have opened at 3 AM. **🖼️ OCR** (browser TextDetector or Tesseract.js) pulls text out of images, video frames and manga pages. Both opt-in.
+**📚 Articles Reader** brings the same hover dictionary to ordinary web pages - news, Wikipedia, docs, blogs, or that Japanese site you should not have opened at 3 AM. **🖼️ OCR** pulls text out of images, manga pages and subtitles burned into a video. Japanese is read by a model trained on manga (PP-OCRv6_manga), other languages by Tesseract.js - all on your device; the picture never leaves it. Both opt-in.
 
 ---
 
@@ -162,9 +170,9 @@ No quests, no lives, no virtual fox whose emotional wellbeing depends on your Tu
 | ❌ No accounts | ❌ No subscriptions | ❌ No telemetry | ❌ No analytics |
 | :---: | :---: | :---: | :---: |
 
-Your study data, mined words and settings live in your browser. Nothing goes to a Kitsumi server, because there is no Kitsumi server.
+Your study data, mined words and settings live in your browser and never go to a Kitsumi server. The only server Kitsumi has is the optional [Kitsumi Vault](https://vault.kitsumi.org) subtitle library: the extension asks it for subtitles only when you switch it on, and you need an account there only to share subtitles.
 
-**Network requests happen only when you ask for them:** searching subtitles, downloading a dictionary, looking a word up in an online dictionary you switched on (explaining a line sends that line to MyMemory only if it's one of your sources), or an AI feature running on your own key. "No collection" is not the same as "no network", and you should be suspicious of any extension that blurs the two. The full list, service by service, is in the [privacy policy](https://kitsumi.org/privacy).
+**Network requests happen only when you ask for them:** searching subtitles, downloading a dictionary, looking a word up in an online dictionary you switched on (explaining a line sends that line to MyMemory only if it's one of your sources, or to DeepL only with your own API key), or an AI feature running on your own key. "No collection" is not the same as "no network", and you should be suspicious of any extension that blurs the two. The full list, service by service, is in the [privacy policy](https://kitsumi.org/privacy).
 
 **About permissions:** the extension asks for broad site access because subtitles have to be drawn over players it can't predict, including ones inside iframes. If that's more than you want to grant, restrict it - right-click the icon → **This can read and change site data** → *On specific sites*, and allow only the streaming sites you use. Everything still works. That's a supported way to run it, not a workaround.
 

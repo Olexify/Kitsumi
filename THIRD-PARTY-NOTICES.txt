@@ -50,19 +50,37 @@ those projects:
   libtiff    https://gitlab.com/libtiff/libtiff
 
 
-3. Japanese vertical recognition data
--------------------------------------
-File:     lib/tesseract/jpn_vert.traineddata
-          (Chrome and Firefox packages only - the Opera store accepts no
-          .traineddata file, so the Opera package leaves it out)
+3. Recognition data, ONNX Runtime and the Japanese text model
+-------------------------------------------------------------
+Tesseract recognition data: none is bundled. When Tesseract reads a language
+(every language except Japanese, and Japanese only with Settings -> OCR ->
+Old Japanese reader) its file loads from https://tessdata.projectnaptha.com
+and is cached on the device.
 Licence:  Apache License 2.0
 Text:     lib/tesseract/LICENSE-tesseract.txt
 Upstream: https://github.com/tesseract-ocr/tessdata
 
-Recognition data for any other language is never bundled, and in the Opera
-package that includes Japanese. When one is needed it loads from
-https://tessdata.projectnaptha.com and is cached on the device, under the same
-licence.
+ONNX Runtime Web 1.31.1 (runs the Japanese text model)
+Files:    lib/ort/ort.wasm.min.js
+          lib/ort/ort-wasm-simd-threaded.mjs
+          lib/ort/ort-wasm-simd.wasm
+          (the WebAssembly is built by Kitsumi from the unmodified v1.31.1
+          source with only the operators the model uses; recipe in
+          tools/ort-build/ of Kitsumi's repository)
+Licence:  MIT, Copyright (c) Microsoft Corporation
+Text:     lib/ort/LICENSE-onnxruntime.txt
+Upstream: https://github.com/microsoft/onnxruntime
+
+Japanese text model PP-OCRv6_manga v0.3 (not bundled: downloaded once, the
+first time Japanese is read, from Kitsumi's unmodified copy at
+https://github.com/Olexify/KitsumiModels, checked by SHA-256 and cached on the
+device)
+Files:    manga_det_fp16.onnx, manga_rec_fp16.onnx, ppocrv6_dict.txt
+Author:   Kellenok - https://huggingface.co/Kellenok/PP-OCRv6_manga
+          fine-tuned from PP-OCRv6 by PaddlePaddle
+          (PaddleOCR, https://github.com/PaddlePaddle/PaddleOCR, Apache-2.0)
+Licence:  Apache License 2.0
+Text:     lib/tesseract/LICENSE-tesseract.txt (the same licence text)
 
 
 4. fflate

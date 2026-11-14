@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Kitsumi browser extension**
-Last updated: 11 November 2026
+Last updated: 14 November 2026
 
 ## Summary
 
@@ -106,7 +106,7 @@ contacts only third-party services, and only in response to an action you take:
 | A card's sentence translation or word list (Anki drafts window: Translate / Look up each word, or the card layout asking for them when a card is sent or mined to Anki), off unless you use them | MyMemory if it is one of your online dictionaries, DeepL if you entered your own key, the AI service you chose in Anki tab -> AI cards (Groq, OpenAI, Google Gemini or OpenRouter) if you chose AI as the translator (your own key); the dictionaries you chose as flashcard dictionaries | The card's sentence (at most 500 characters) for a translation, in the order you chose; each word of that sentence (at most 10), looked up as above |
 | Play a word's pronunciation | assets.languagepod101.com | The word and its reading. Kitsumi fetches the recording once to check that one exists before playing it |
 | A card's word audio, off until you turn it on (Anki tab -> Card attachments -> Word audio from JapanesePod101), for a note type with a word-audio field (Lapis / Kiku ExpressionAudio, Senren wordAudio) | assets.languagepod101.com | The mined word and its reading, once per card sent to Anki. The recording goes from Kitsumi to your own Anki (AnkiConnect, on your computer) |
-| Read text from an image | Nothing, for Japanese vertical text. For any other language, tessdata.projectnaptha.com | The name of the language. The picture is recognised on your device and never leaves it |
+| Read text from an image or a video's burned-in subtitle | For Japanese, github.com (Kitsumi's own public repository Olexify/KitsumiModels), once. For any other language - or Japanese with the Old Japanese reader setting on - tessdata.projectnaptha.com, once per language | A file request for the recognition model or data. The picture is recognised on your device and never leaves it |
 | Generate subtitles with AI, optional | Groq | The audio of the video or file you chose, plus your own Groq API key |
 | AI card text, optional (Anki tab -> AI cards: the field prompts on the cards you make - never auto-mine - the Anki drafts window's "AI: write" button, and AI as the sentence translator) | The one service you chose there: Groq, OpenAI, Google Gemini or OpenRouter (OpenRouter passes it on to the model's provider you picked) | Your field prompts with the card's word, reading, subtitle line, definition and translation filled in (or the word and the line for "AI: write"), plus your own API key for that service |
 | Sync across browsers, optional (Settings -> Sync across browsers; off until you say yes) | Your browser's own sync service, under your own browser account: Google (Chrome, Edge, Brave) or Mozilla (Firefox Account). Never a server of Kitsumi's | Your Memories, known words, Review and game progress and your Kitsumi settings (never API keys, dictionaries or clips), compressed, in the extension's sync storage of your account, which your browser keeps in sync between your own signed-in browsers |
@@ -163,13 +163,16 @@ own API key. With no key present, no request is made to Groq, OpenAI, Google
 Gemini, OpenRouter or WaveSpeed at
 any time.
 
-**About the OCR download.** Japanese vertical recognition works entirely
-offline; its data ships inside the extension. Any other language downloads its
+**About the OCR download.** Nothing for reading text ships inside the extension
+except the programs that do the reading. The first time you read Japanese (a manga
+page, an image, a subtitle drawn into a video), the extension downloads Kitsumi's
+Japanese text model once (about 12 MB) from Kitsumi's own public GitHub repository
+(Olexify/KitsumiModels) and keeps it on your device. Any other language - and
+Japanese when Settings -> OCR -> Old Japanese reader is on - downloads its
 recognition data once, from tessdata.projectnaptha.com, and keeps it on your
-device afterwards. The only thing sent is the name of the language. In the
-Opera version of Kitsumi this also applies to Japanese, because Opera's store
-does not accept that file type in a package. What is downloaded is recognition
-data, not program code, and none of your images or text is uploaded for it.
+device afterwards; the only thing sent is the name of the language. What is
+downloaded is recognition data, not program code, and none of your images or
+text is uploaded for it.
 
 Each third-party service handles the data it receives under its own privacy
 policy. If you enable one of these features, you are choosing to send that
