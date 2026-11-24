@@ -80,6 +80,8 @@ No more `anime → Google → random subtitle site → popup → popup → wrong
 
 **🎧 Cleaner YouTube captions.** Auto-captions love `[Music]`, `[Applause]` and `[笑い]`. Kitsumi hides them by default, so the line reads cleanly and the sentence you mine doesn't carry them. Long auto-caption lines can also be cut at the speaker's pauses, so you read along instead of ahead.
 
+**🎙️ Live subtitles from the video's sound** *(arriving with the next update)*. No subtitles anywhere? Kitsumi listens to the video you are playing and writes each line moments after it is said - with your own Groq, Google Gemini or OpenAI key, or free on your own computer with **[Kitsumi Live Server](https://github.com/Olexify/KitsumiLiveServer)**: a one-file Windows setup, and the sound stays on your PC. A finished track can be shared on Kitsumi Vault, so the next person doesn't have to make it again. Made by a machine, so expect mistakes.
+
 ---
 
 ## 📖 Hover a word. Know a word.
