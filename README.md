@@ -70,9 +70,9 @@ Because some subtitle files have perfect translation, perfect timing, and the vi
 
 ### 🔍 Find subtitles without leaving the video
 
-| 🦊 Jimaku | 🌐 OpenSubtitles | 📥 SubDL | 🎌 Kitsunekko | 🗄️ Kitsumi Vault |
-| :---: | :---: | :---: | :---: | :---: |
-| Anime · 🇯🇵 JP | Movies & anime · 🌍 | Large database · 🌍 | Anime · 🇯🇵 JP | Shared by Kitsumi users · 🌍 |
+| 🦊 Jimaku | 🌐 OpenSubtitles | 📥 SubDL | 🗄️ Kitsumi Vault |
+| :---: | :---: | :---: | :---: |
+| Anime · 🇯🇵 JP | Movies & anime · 🌍 | Large database · 🌍 | Shared with permission · 🌍 |
 
 No more `anime → Google → random subtitle site → popup → popup → wrong episode → wrong format → why am I here`. **Side quest: skipped.**
 
@@ -172,7 +172,7 @@ No quests, no lives, no virtual fox whose emotional wellbeing depends on your Tu
 | ❌ No accounts | ❌ No subscriptions | ❌ No telemetry | ❌ No analytics |
 | :---: | :---: | :---: | :---: |
 
-Your study data, mined words and settings live in your browser and never go to a Kitsumi server. The only server Kitsumi has is the optional [Kitsumi Vault](https://vault.kitsumi.org) subtitle library: the extension asks it for subtitles only when you switch it on, and you need an account there only to share subtitles.
+Your study data, mined words and settings live in your browser and never go to a Kitsumi server. Apart from the monthly support total read from olexify.dev, the only server of Kitsumi's it can ask is the optional [Kitsumi Vault](https://vault.kitsumi.org) subtitle library: the extension asks it for subtitles only when you switch it on, and you need an account there only to share subtitles.
 
 **Network requests happen only when you ask for them:** searching subtitles, downloading a dictionary, looking a word up in an online dictionary you switched on (explaining a line sends that line to MyMemory only if it's one of your sources, or to DeepL only with your own API key), or an AI feature running on your own key. "No collection" is not the same as "no network", and you should be suspicious of any extension that blurs the two. The full list, service by service, is in the [privacy policy](https://kitsumi.org/privacy).
 
