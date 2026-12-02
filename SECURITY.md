@@ -15,9 +15,11 @@ priority, and you can be credited in the changelog if you wish.
 
 ## Scope
 
-Kitsumi has no server and no accounts, so reports concern the extension
-itself: for example a page being able to run code in the extension, read what
-Kitsumi stores, or make Kitsumi send data somewhere it should not.
+Reports can concern the extension, kitsumi.org or the Kitsumi Vault
+(vault.kitsumi.org): for example a page being able to run code in the
+extension, read what Kitsumi stores, or make Kitsumi send data somewhere it
+should not. Please don't access other people's data or disrupt the services
+while testing.
 
 ## Supported versions
 

@@ -100,8 +100,10 @@ you are a consumer, this licence does not affect your statutory rights.
 6. Use of the software
 ----------------------
 
-Kitsumi is a tool. It hosts no video, no subtitles and no dictionaries, and it
-supplies no copyrighted content of its own. What it shows you comes from the
+Kitsumi is a tool. The extension package contains no video, no subtitles and no
+full dictionaries. Some openly licensed dictionary data is published in
+Olexify's GitHub repositories, each under its own licence. The Kitsumi Vault is
+a separate service with its own rules. What it shows you comes from the
 page you are on, from files you provide, or from third-party services you
 choose to enable.
 

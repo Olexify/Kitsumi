@@ -1,14 +1,14 @@
 # Privacy Policy
 
 **Kitsumi browser extension**
-Last updated: 24 November 2026
+Last updated: 2 December 2026
 
 ## Summary
 
 The extension has no accounts and no analytics. Everything it stores, it
-stores in your own browser. The developer runs one server, the Kitsumi Vault
-subtitle library, and the extension asks it for subtitles only when you switch
-the Vault on. It makes network requests only when you use a
+stores in your own browser. The developer also runs the Kitsumi Vault, a
+subtitle library with its own website; the extension asks it for subtitles only
+when you switch the Vault on. The extension makes network requests only when you use a
 feature that needs one, or to show this month's support total on the occasional
 support reminder, and every one of those is listed below.
 
@@ -86,8 +86,7 @@ computer, which Kitsumi does not keep a copy of or send anywhere.
 
 ## When Kitsumi makes network requests
 
-Apart from the support total and the optional Kitsumi Vault (both below), Kitsumi
-contacts only third-party services, and only in response to an action you take:
+Apart from the support total and the optional Kitsumi Vault (both below), Kitsumi contacts only third-party services, and only in response to an action you take:
 
 | You do this | Kitsumi contacts | What is sent |
 | :--- | :--- | :--- |
@@ -107,8 +106,8 @@ contacts only third-party services, and only in response to an action you take:
 | Play a word's pronunciation | assets.languagepod101.com | The word and its reading. Kitsumi fetches the recording once to check that one exists before playing it |
 | A card's word audio, off until you turn it on (Anki tab -> Card attachments -> Word audio from JapanesePod101), for a note type with a word-audio field (Lapis / Kiku ExpressionAudio, Senren wordAudio) | assets.languagepod101.com | The mined word and its reading, once per card sent to Anki. The recording goes from Kitsumi to your own Anki (AnkiConnect, on your computer) |
 | Read text from an image or a video's burned-in subtitle | For Japanese, github.com (Kitsumi's own public repository Olexify/KitsumiModels), once. For any other language - or Japanese with the Old Japanese reader setting on - tessdata.projectnaptha.com, once per language | A file request for the recognition model or data. The picture is recognised on your device and never leaves it |
-| Generate subtitles with AI from a file, optional | Groq | The audio of the video or file you chose, plus your own Groq API key |
-| Live subtitles from the video's sound, optional (Local -> Live generate on this page; nothing is sent until you press it, and it stops when you stop it or leave the page) | The one service you chose there: Groq, Google Gemini, OpenAI, or a server of your own whose address you typed (the Kitsumi live server on your computer, or one you run on another computer of yours) | While it runs: the playing video's sound, a few seconds at a time (only the parts where someone speaks), the language you learn, the line just written (so words carry over), plus your own key for that service. Nothing goes to Kitsumi; "Share this track on Kitsumi Vault" only saves the file and opens the Vault's upload page |
+| Generate subtitles with AI from a file, optional | The service you chose for live subtitles: Groq, OpenAI, or a server of your own (the Kitsumi live server on your computer: then nothing leaves it) | The audio of the video or file you chose, the language you learn, plus your own key for that service |
+| Live subtitles from the video's sound, optional (Local -> Live generate on this page; nothing is sent until you press it, and it stops when you stop it or leave the page) | The one service you chose there: Groq, Google Gemini, OpenAI, or a server of your own whose address you typed (the Kitsumi live server on your computer, or one you run on another computer of yours) | While it runs: the playing video's sound, a few seconds at a time (only the parts where someone speaks), the language you learn, the line just written (so words carry over), plus your own key for that service. Nothing goes to Kitsumi |
 | AI card text, optional (Anki tab -> AI cards: the field prompts on the cards you make - never auto-mine - the Anki drafts window's "AI: write" button, and AI as the sentence translator) | The one service you chose there: Groq, OpenAI, Google Gemini or OpenRouter (OpenRouter passes it on to the model's provider you picked) | Your field prompts with the card's word, reading, subtitle line, definition and translation filled in (or the word and the line for "AI: write"), plus your own API key for that service |
 | Sync across browsers, optional (Settings -> Sync across browsers; off until you say yes) | Your browser's own sync service, under your own browser account: Google (Chrome, Edge, Brave) or Mozilla (Firefox Account). Never a server of Kitsumi's | Your Memories, known words, Review and game progress and your Kitsumi settings (never API keys, dictionaries or clips), compressed, in the extension's sync storage of your account, which your browser keeps in sync between your own signed-in browsers |
 | The magic helper's AI row, optional (the line panel on the video: Translate, Breakdown, Grammar, Nuance and tone, Ask a question) | The AI service you chose in Anki tab -> AI cards (Groq, OpenAI, Google Gemini or OpenRouter) | Only when you click one of them: the subtitle line (at most 400 characters), up to 3 lines before it for context, the language you learn and yours, and your question (at most 300 characters) for "Ask a question". Plus your own API key for that service |
@@ -256,7 +255,10 @@ All features continue to work on the sites you allow.
 Everything above is about the extension. The website where this policy is
 published, kitsumi.org, is hosted on Cloudflare Workers:
 
-- It sets no cookies, has no accounts, and shows no advertising. Its fonts and
+- It has no accounts, no advertising and no tracking cookies. Cloudflare, which
+  hosts and protects the site, may set one security cookie, cf_clearance, after
+  checking that a visitor is not a bot. It can last up to a year. Kitsumi does
+  not use it to identify or follow you. The site's fonts and
   scripts come from kitsumi.org itself (no Google Fonts or other font
   services).
 - Cloudflare, as the host, processes visitors' IP addresses and request data
@@ -288,11 +290,10 @@ published, kitsumi.org, is hosted on Cloudflare Workers:
 
 ## The Kitsumi Vault (vault.kitsumi.org)
 
-The Vault is the developer's subtitle library, hosted on Cloudflare Workers
+The Vault is the developer's subtitle library and forum, hosted on Cloudflare Workers
 (Cloudflare's privacy policy applies to the hosting:
-https://www.cloudflare.com/privacypolicy/). Using its subtitles in the
-extension needs no account (see the table above). Sharing subtitles on
-vault.kitsumi.org does:
+https://www.cloudflare.com/privacypolicy/). Reading it needs no
+account. Sharing subtitles and posting on vault.kitsumi.org does:
 
 - Sign-in: you type your email and receive a 6-digit code. The email is sent
   through Resend (EU region, https://resend.com/legal/privacy-policy) to

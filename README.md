@@ -76,11 +76,11 @@ Because some subtitle files have perfect translation, perfect timing, and the vi
 
 No more `anime → Google → random subtitle site → popup → popup → wrong episode → wrong format → why am I here`. **Side quest: skipped.**
 
-**🗄️ [Kitsumi Vault](https://vault.kitsumi.org)** is the community's own subtitle library: find a show, download its `.srt` / `.ass`, or share subtitles you made or timed, in any language. Switch it on in Kitsumi (Settings → Subtitle providers) and its subtitles load by themselves while you watch. Reading needs no account; sharing takes an email code.
+**🗄️ [Kitsumi Vault](https://vault.kitsumi.org)** is Kitsumi's own subtitle library, for subtitles shared with their owners' permission. Every set is checked before it is shown. It is new and still small. Switch it on in Kitsumi (Settings → Subtitle providers) and its subtitles load by themselves while you watch. Reading needs no account; sharing takes an email code.
 
 **🎧 Cleaner YouTube captions.** Auto-captions love `[Music]`, `[Applause]` and `[笑い]`. Kitsumi hides them by default, so the line reads cleanly and the sentence you mine doesn't carry them. Long auto-caption lines can also be cut at the speaker's pauses, so you read along instead of ahead.
 
-**🎙️ Live subtitles from the video's sound** *(arriving with the next update)*. No subtitles anywhere? Kitsumi listens to the video you are playing and writes each line moments after it is said - with your own Groq, Google Gemini or OpenAI key, or free on your own computer with **[Kitsumi Live Server](https://github.com/Olexify/KitsumiLiveServer)**: a one-file Windows setup, and the sound stays on your PC. A finished track can be shared on Kitsumi Vault, so the next person doesn't have to make it again. Made by a machine, so expect mistakes.
+**🎙️ Live subtitles from the video's sound**. No subtitles anywhere? Kitsumi listens to the video you are playing and writes each line moments after it is said - with your own Groq, Google Gemini or OpenAI key, or free on your own computer with **[Kitsumi Live Server](https://github.com/Olexify/KitsumiLiveServer)**: a one-file Windows setup, and the sound stays on your PC. You can save a finished track as a file for your own use. Made by a machine, so expect mistakes.
 
 ---
 
