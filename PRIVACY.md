@@ -101,10 +101,11 @@ Apart from the support total and the optional Kitsumi Vault (both below), Kitsum
 | Download a word pack for Advanced scanning in the Dict tab | raw.githubusercontent.com (Kitsumi's own public repository on GitHub, Olexify/KitsumiOPS) | A file request for that pack, and - while a pack is installed - for the list of pack versions (index.json), at most once a week when you open the Dict tab. No personal data. Subtitle lines are split on your device and never sent anywhere |
 | Look up a word online, off until you turn it on | The dictionary services you selected: Jisho, Jotoba, KRDict (with your own key), Wiktionary, freedictionaryapi.com, dictionaryapi.dev or MyMemory | The word you looked up, and forms of it Kitsumi works out to find its entry: its dictionary form (食べていた → 食べる, 먹었어요 → 먹다), the word a "form of" definition names, the spelling a Wiktionary page points to (准备 → 準備), the words inside a compound no dictionary lists whole (楽園歴 → 楽園, 歴) or inside a stretch of kana read as one piece (はいもう → はい, もう), and a part of a word you hover in the popup (曇りなく → なく) |
 | Explain a subtitle line (the star on the line), off until you turn online dictionaries on | The dictionary services you selected; MyMemory if it is one of them; DeepL if you entered your own DeepL API key | Each word of that line, looked up as above; and the line itself (at most 500 characters) for a translation - to MyMemory (with your email, if you entered one) and/or DeepL (with your key), in the order you chose |
+| Translation line -> "Translate the lines when there is no translation track", off until you turn it on (and online dictionaries must be on for the online services) | In Chrome, nothing while its on-device translator has the language pack (Chrome downloads the pack itself, from Google, when you turn the switch on); otherwise MyMemory if it is one of your online dictionaries, DeepL if you entered your own key, the AI service you chose if you chose AI as the translator (your own key) | Each subtitle line shown while no translation track is loaded (at most 500 characters), once per line, in the order you chose in Dictionary tab -> Keys |
 | Furigana over Japanese subtitles when no Japanese dictionary is installed, off until you turn online dictionaries on (and furigana off turns it off) | The dictionary services you selected | The words of the subtitle line on screen (at most 6 per line, one at a time, only while the tab is visible and the line stays on screen), looked up as above - each word once, then remembered on that page |
 | A card's sentence translation or word list (Anki drafts window: Translate / Look up each word, or the card layout asking for them when a card is sent or mined to Anki), off unless you use them | MyMemory if it is one of your online dictionaries, DeepL if you entered your own key, the AI service you chose in Anki tab -> AI cards (Groq, OpenAI, Google Gemini or OpenRouter) if you chose AI as the translator (your own key); the dictionaries you chose as flashcard dictionaries | The card's sentence (at most 500 characters) for a translation, in the order you chose; each word of that sentence (at most 10), looked up as above |
-| Play a word's pronunciation | assets.languagepod101.com | The word and its reading. Kitsumi fetches the recording once to check that one exists before playing it |
-| A card's word audio, off until you turn it on (Anki tab -> Card attachments -> Word audio from JapanesePod101), for a note type with a word-audio field (Lapis / Kiku ExpressionAudio, Senren wordAudio) | assets.languagepod101.com | The mined word and its reading, once per card sent to Anki. The recording goes from Kitsumi to your own Anki (AnkiConnect, on your computer) |
+| Play a word's pronunciation, with Subs -> Voice source -> Wikimedia recordings chosen | commons.wikimedia.org, upload.wikimedia.org | The word and the study language, on a click. If no recording is found, a voice built into your browser reads it instead |
+| The YouGlish button in the dictionary popup, off until you turn it on (Subs -> Hear it in real videos) | youglish.com | Opens youglish.com in a new tab with the word and the language, only when you click it |
 | Read text from an image or a video's burned-in subtitle | For Japanese, github.com (Kitsumi's own public repository Olexify/KitsumiModels), once. For any other language - or Japanese with the Old Japanese reader setting on - tessdata.projectnaptha.com, once per language | A file request for the recognition model or data. The picture is recognised on your device and never leaves it |
 | Generate subtitles with AI from a file, optional | The service you chose for live subtitles: Groq, OpenAI, or a server of your own (the Kitsumi live server on your computer: then nothing leaves it) | The audio of the video or file you chose, the language you learn, plus your own key for that service |
 | Live subtitles from the video's sound, optional (Local -> Live generate on this page; nothing is sent until you press it, and it stops when you stop it or leave the page) | The one service you chose there: Groq, Google Gemini, OpenAI, or a server of your own whose address you typed (the Kitsumi live server on your computer, or one you run on another computer of yours) | While it runs: the playing video's sound, a few seconds at a time (only the parts where someone speaks), the language you learn, the line just written (so words carry over), plus your own key for that service. Nothing goes to Kitsumi |
@@ -221,20 +222,22 @@ switch them on:
   DeepL with that key for its translation, in the order you choose (by default
   only when MyMemory's daily limit is used up); the key is kept only in your
   browser.
+  If you turn on "Translate the lines when there is no translation track"
+  (Subs tab -> Translation line), each subtitle line shown without a
+  translation track goes to the same translator, once per line - unless Chrome
+  translates it on your computer.
 - **The AI features** send the subtitle line, or the audio of the video you
   asked to transcribe, to the provider whose API key you entered.
 
 Nothing else from the page is ever transmitted, and none of it is ever stored
 outside your browser.
 
-If you would rather narrow this, both browsers let you restrict an extension
-to specific sites:
+If you would rather narrow this:
 
 - **Chrome:** right-click the extension icon, "This can read and change site
-  data", "On specific sites".
-- **Firefox:** Add-ons Manager, Kitsumi, Permissions.
-
-All features continue to work on the sites you allow.
+  data", "On specific sites". Kitsumi keeps working on the sites you allow.
+- **Firefox:** this version of Kitsumi cannot be limited to specific sites; its
+  site access is granted when you install it.
 
 ## What Kitsumi never does
 
