@@ -240,7 +240,7 @@ All features continue to work on the sites you allow.
 
 - No user accounts, sign-in, or registration.
 - No analytics, telemetry, crash reporting, or usage tracking.
-- No advertising and no advertising identifiers.
+- No ad tracking and no advertising identifiers.
 - No cookies. Kitsumi neither sets nor reads any. When it loads a caption file or
   an image from the site you are on, your browser sends that site's own cookies
   with the request, as it does for the page itself.
