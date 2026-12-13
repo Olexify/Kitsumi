@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Kitsumi browser extension**
-Last updated: 2 December 2026
+Last updated: 12 December 2026
 
 ## Summary
 
@@ -105,9 +105,10 @@ Apart from the support total and the optional Kitsumi Vault (both below), Kitsum
 | Furigana over Japanese subtitles when no Japanese dictionary is installed, off until you turn online dictionaries on (and furigana off turns it off) | The dictionary services you selected | The words of the subtitle line on screen (at most 6 per line, one at a time, only while the tab is visible and the line stays on screen), looked up as above - each word once, then remembered on that page |
 | A card's sentence translation or word list (Anki drafts window: Translate / Look up each word, or the card layout asking for them when a card is sent or mined to Anki), off unless you use them | MyMemory if it is one of your online dictionaries, DeepL if you entered your own key, the AI service you chose in Anki tab -> AI cards (Groq, OpenAI, Google Gemini or OpenRouter) if you chose AI as the translator (your own key); the dictionaries you chose as flashcard dictionaries | The card's sentence (at most 500 characters) for a translation, in the order you chose; each word of that sentence (at most 10), looked up as above |
 | Play a word's pronunciation, with Subs -> Voice source -> Wikimedia recordings chosen | commons.wikimedia.org, upload.wikimedia.org | The word and the study language, on a click. If no recording is found, a voice built into your browser reads it instead |
+| Make an Anki card whose note type has a word-audio field | commons.wikimedia.org (from Kitsumi), upload.wikimedia.org (from Anki, which downloads the recording) | The word and the study language, when the card is made. No recording found = the field stays empty |
 | The YouGlish button in the dictionary popup, off until you turn it on (Subs -> Hear it in real videos) | youglish.com | Opens youglish.com in a new tab with the word and the language, only when you click it |
 | Read text from an image or a video's burned-in subtitle | For Japanese, github.com (Kitsumi's own public repository Olexify/KitsumiModels), once. For any other language - or Japanese with the Old Japanese reader setting on - tessdata.projectnaptha.com, once per language | A file request for the recognition model or data. The picture is recognised on your device and never leaves it |
-| Generate subtitles with AI from a file, optional | The service you chose for live subtitles: Groq, OpenAI, or a server of your own (the Kitsumi live server on your computer: then nothing leaves it) | The audio of the video or file you chose, the language you learn, plus your own key for that service |
+| Generate subtitles with AI from a file, optional | The service you chose for live subtitles: Groq, OpenAI, Google Gemini (a Gemini Transcribe model; the audio is uploaded to Google's file storage for the request and deleted right after), or a server of your own (the Kitsumi live server on your computer: then nothing leaves it) | The audio of the video or file you chose, the language you learn, plus your own key for that service |
 | Live subtitles from the video's sound, optional (Local -> Live generate on this page; nothing is sent until you press it, and it stops when you stop it or leave the page) | The one service you chose there: Groq, Google Gemini, OpenAI, or a server of your own whose address you typed (the Kitsumi live server on your computer, or one you run on another computer of yours) | While it runs: the playing video's sound, a few seconds at a time (only the parts where someone speaks), the language you learn, the line just written (so words carry over), plus your own key for that service. Nothing goes to Kitsumi |
 | AI card text, optional (Anki tab -> AI cards: the field prompts on the cards you make - never auto-mine - the Anki drafts window's "AI: write" button, and AI as the sentence translator) | The one service you chose there: Groq, OpenAI, Google Gemini or OpenRouter (OpenRouter passes it on to the model's provider you picked) | Your field prompts with the card's word, reading, subtitle line, definition and translation filled in (or the word and the line for "AI: write"), plus your own API key for that service |
 | Sync across browsers, optional (Settings -> Sync across browsers; off until you say yes) | Your browser's own sync service, under your own browser account: Google (Chrome, Edge, Brave) or Mozilla (Firefox Account). Never a server of Kitsumi's | Your Memories, known words, Review and game progress and your Kitsumi settings (never API keys, dictionaries or clips), compressed, in the extension's sync storage of your account, which your browser keeps in sync between your own signed-in browsers |
@@ -179,6 +180,17 @@ text is uploaded for it.
 Each third-party service handles the data it receives under its own privacy
 policy. If you enable one of these features, you are choosing to send that
 content to that provider, under your own account where a key is involved.
+
+## Kitsumi for Android (the app)
+
+The Android app (Google Play and GitHub, package `org.kitsumi.app`) is the same Kitsumi, built in as an extension inside an app that has its own browser (Firefox's engine, GeckoView). Everything in this policy applies to it, with these differences:
+
+- It has no accounts, no ads and no analytics, and it contains no donation links. Nothing goes to the developer's servers.
+- The app asks Android for one permission: Internet. It does not ask for your location, contacts, files, camera or microphone.
+- Your words, Memories, Review, progress, settings and dictionaries stay on the phone, in the app's own storage. Clearing the app's data in Android's settings, or uninstalling the app, deletes them. Android may include the app's data in your own Google device backup, under your Google account's settings.
+- The in-app browser opens the websites you choose, like any browser. Those sites see your visit under their own policies. Kitsumi does not collect or send the pages you visit.
+- Text you select in another app and send to Kitsumi ("Look up in Kitsumi", or Share) is used only to open Look up on the phone. It is sent nowhere unless you press a lookup that needs an online dictionary.
+- The features listed above that send something (subtitle search, word audio, AI card text, Speak it, live subtitles) send it only after you use them, to the service you chose, and Kitsumi does not keep it. On Google Play's Data safety form these are declared as optional, user-started and processed ephemerally: in-app search history, voice or sound recordings, and other user-generated content.
 
 ## Donations
 
