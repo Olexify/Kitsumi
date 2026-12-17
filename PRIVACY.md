@@ -193,6 +193,14 @@ The Android app (Google Play and GitHub, package `org.kitsumi.app`) is the same 
 - Text you select in another app and send to Kitsumi ("Look up in Kitsumi", or Share) is used only to open Look up on the phone. It is sent nowhere unless you press a lookup that needs an online dictionary.
 - The features listed above that send something (subtitle search, word audio, AI card text, Speak it, live subtitles) send it only after you use them, to the service you chose, and Kitsumi does not keep it. On Google Play's Data safety form these are declared as optional, user-started and processed ephemerally: in-app search history, voice or sound recordings, and other user-generated content.
 
+## Kitsumi for Safari (iPhone, iPad and Mac)
+
+The App Store version is the same Kitsumi, as a Safari extension. Everything in this policy applies to it, with these differences:
+
+- It contains no donation links and does not ask for the monthly support total.
+- It has no "Check for updates" button. The App Store updates it.
+- Some features do not work in Safari, such as live subtitles made from a video's sound. What this policy says about them does not apply there.
+
 ## Donations
 
 Kitsumi shows optional donation options: Patreon, a Monobank Jar, Ko-fi, and crypto addresses (USDT, USDC, BTC, ETH, XMR, SOL, LTC). Donating unlocks nothing.
