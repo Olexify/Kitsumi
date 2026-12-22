@@ -23,5 +23,5 @@ while testing.
 
 ## Supported versions
 
-Only the latest version published in the Chrome Web Store and on Firefox
-Add-ons receives fixes.
+Only the latest version published in the Chrome Web Store, on Firefox Add-ons
+and in the App Store receives fixes.

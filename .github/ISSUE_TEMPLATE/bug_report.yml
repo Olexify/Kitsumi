@@ -26,6 +26,8 @@ body:
         - Firefox (desktop)
         - Firefox (Android)
         - Edge
+        - Safari (iPhone / iPad)
+        - Safari (Mac)
         - Other Chromium browser
     validations:
       required: true
@@ -34,7 +36,7 @@ body:
     id: browser_version
     attributes:
       label: Browser version
-      placeholder: "Chrome 141, Firefox 145..."
+      placeholder: "Chrome 141, Firefox 145, iOS 26..."
     validations:
       required: true
 

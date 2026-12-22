@@ -8,11 +8,11 @@ Watching foreign videos with *English* subtitles never taught anyone a language.
 
 Japanese is the main focus; 45+ other languages come along for the ride.
 
-<p align="center"><a href="https://addons.mozilla.org/firefox/addon/Kitsumi/"><img src="https://img.shields.io/badge/Firefox-Install-18181B?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=FF7139&color=18181B" height="44" alt="Firefox Install"></a>&nbsp;<a href="https://chromewebstore.google.com/detail/Kitsumi/ciiembegoahhehnfdkbanhioobokjdkd"><img src="https://img.shields.io/badge/Chrome-Install-18181B?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=4285F4&color=18181B" height="44" alt="Chrome Install"></a>&nbsp;<a href="https://discord.gg/UpmNHxT7PF"><img src="https://img.shields.io/badge/Discord-Join-18181B?style=for-the-badge&logo=discord&logoColor=white&labelColor=5865F2&color=18181B" height="44" alt="Discord Join"></a></p>
+<p align="center"><a href="https://addons.mozilla.org/firefox/addon/Kitsumi/"><img src="https://img.shields.io/badge/Firefox-Install-18181B?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=FF7139&color=18181B" height="44" alt="Firefox Install"></a>&nbsp;<a href="https://chromewebstore.google.com/detail/Kitsumi/ciiembegoahhehnfdkbanhioobokjdkd"><img src="https://img.shields.io/badge/Chrome-Install-18181B?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=4285F4&color=18181B" height="44" alt="Chrome Install"></a>&nbsp;<a href="https://apps.apple.com/us/app/kitsumi/id6846770688"><img src="https://img.shields.io/badge/App_Store-Install-18181B?style=for-the-badge&logo=safari&logoColor=white&labelColor=0A84FF&color=18181B" height="44" alt="App Store Install (Safari on iPhone, iPad and Mac)"></a>&nbsp;<a href="https://discord.gg/UpmNHxT7PF"><img src="https://img.shields.io/badge/Discord-Join-18181B?style=for-the-badge&logo=discord&logoColor=white&labelColor=5865F2&color=18181B" height="44" alt="Discord Join"></a></p>
 
 <p align="center"><a href="https://chromewebstore.google.com/detail/Kitsumi/ciiembegoahhehnfdkbanhioobokjdkd"><img src=".github/assets/banner_header.png" width="900" alt="Kitsumi - learn languages while you watch, 46 languages"></a></p>
 
-<p align="center"><b>Free · no account · no subscription · no telemetry · Firefox & Chrome · interface in 20 languages</b><br><a href="https://kitsumi.org/">kitsumi.org</a></p>
+<p align="center"><b>Free · no account · no subscription · no telemetry · Firefox, Chrome & Safari · interface in 20 languages</b><br><a href="https://kitsumi.org/">kitsumi.org</a></p>
 
 ---
 
@@ -47,7 +47,7 @@ And yes, Japanese gets special treatment. Kanji declared war first. 🇯🇵⚔�
 
 ## ⚡ Your first episode in about five minutes
 
-1. **Install**, open a video, click the 🦊 icon.
+1. **Install**, open a video, click the 🦊 icon. (iPhone, iPad, Mac: turn Kitsumi on in Safari's extension settings first.)
 2. **Pick your language** on the welcome screen - it sets sensible defaults.
 3. **Download one dictionary** from the Dict tab. One is enough to start.
 4. **Get subtitles** - pick the track on YouTube, *Search* the providers, or drop in your own `.srt` / `.vtt` / `.ass`.
@@ -80,7 +80,7 @@ No more `anime → Google → random subtitle site → popup → popup → wrong
 
 **🎧 Cleaner YouTube captions.** Auto-captions love `[Music]`, `[Applause]` and `[笑い]`. Kitsumi hides them by default, so the line reads cleanly and the sentence you mine doesn't carry them. Long auto-caption lines can also be cut at the speaker's pauses, so you read along instead of ahead.
 
-**🎙️ Live subtitles from the video's sound**. No subtitles anywhere? Kitsumi listens to the video you are playing and writes each line moments after it is said - with your own Groq, Google Gemini or OpenAI key, or free on your own computer with **[Kitsumi Live Server](https://github.com/Olexify/KitsumiLiveServer)**: a one-file Windows setup, and the sound stays on your PC. You can save a finished track as a file for your own use. Made by a machine, so expect mistakes.
+**🎙️ Live subtitles from the video's sound**. No subtitles anywhere? Kitsumi listens to the video you are playing and writes each line moments after it is said - with your own Groq, Google Gemini or OpenAI key, or free on your own computer with **[Kitsumi Live Server](https://github.com/Olexify/KitsumiLiveServer)**: a one-file Windows setup, and the sound stays on your PC. You can save a finished track as a file for your own use. Made by a machine, so expect mistakes. Not available in Safari.
 
 ---
 
@@ -182,7 +182,7 @@ Your study data, mined words and settings live in your browser and never go to a
 
 ## 🚀 Get Kitsumi
 
-<p align="center"><a href="https://addons.mozilla.org/firefox/addon/Kitsumi/"><img src="https://img.shields.io/badge/Firefox-Install-18181B?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=FF7139&color=18181B" height="56" alt="Firefox Install"></a>&nbsp;&nbsp;<a href="https://chromewebstore.google.com/detail/Kitsumi/ciiembegoahhehnfdkbanhioobokjdkd"><img src="https://img.shields.io/badge/Chrome-Install-18181B?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=4285F4&color=18181B" height="56" alt="Chrome Install"></a></p>
+<p align="center"><a href="https://addons.mozilla.org/firefox/addon/Kitsumi/"><img src="https://img.shields.io/badge/Firefox-Install-18181B?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=FF7139&color=18181B" height="56" alt="Firefox Install"></a>&nbsp;&nbsp;<a href="https://chromewebstore.google.com/detail/Kitsumi/ciiembegoahhehnfdkbanhioobokjdkd"><img src="https://img.shields.io/badge/Chrome-Install-18181B?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=4285F4&color=18181B" height="56" alt="Chrome Install"></a>&nbsp;&nbsp;<a href="https://apps.apple.com/us/app/kitsumi/id6846770688"><img src="https://img.shields.io/badge/App_Store-Install-18181B?style=for-the-badge&logo=safari&logoColor=white&labelColor=0A84FF&color=18181B" height="56" alt="App Store Install (Safari on iPhone, iPad and Mac)"></a></p>
 
 ## ❤️ Support and links
 
