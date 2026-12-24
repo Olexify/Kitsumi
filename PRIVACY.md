@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Kitsumi browser extension**
-Last updated: 23 December 2026
+Last updated: 25 December 2026
 Responsible for this extension and for the data described here: Olexify, the developer of Kitsumi - olexifyyy@gmail.com
 
 ## Summary
@@ -188,9 +188,10 @@ The Android app (Google Play and GitHub, package `org.kitsumi.app`) is the same 
 
 - It has no accounts, no ads and no analytics, and it contains no donation links. Nothing goes to the developer's servers, unless you turn on Kitsumi Vault as a subtitle provider (off by default). Then what you search for, the language, and the show and episode you pick are sent to vault.kitsumi.org, as described above.
 - The app asks Android for one permission: Internet. It does not ask for your location, contacts, files, camera or microphone.
-- Your words, Memories, Review, progress, settings and dictionaries stay on the phone, in the app's own storage. Clearing the app's data in Android's settings, or uninstalling the app, deletes them. The app opts out of Android's cloud backup, so its data (including any API key you typed in) is not copied to your Google account.
+- Your words, Memories, Review, progress, settings and dictionaries stay on the phone, in the app's own storage. Clearing the app's data in Android's settings, or uninstalling the app, deletes them. The app opts out of Android's cloud backup, so its data (including any API key you typed in) is not copied to your Google account. The Look up and Practice screens use the same optional online dictionaries and the same consent as the extension.
 - The in-app browser opens the websites you choose, like any browser. Those sites see your visit under their own policies. Kitsumi does not collect or send the pages you visit.
 - The app's browser is built on Firefox's engine. To warn you about harmful pages, the engine by itself downloads lists of dangerous sites from Google Safe Browsing. It may also download security data from Mozilla. Like any web request, these show your IP address to those services.
+- Some sites, such as Netflix and Crunchyroll, play copy-protected video (DRM). The app asks you once per site before it allows this. If you allow it, Android's own protection system answers the site's video service, which can then recognise this device. Kitsumi does not see or store that information. "Clear cookies and cache" in the browser's menu makes the app ask again.
 - Text you select in another app and send to Kitsumi ("Look up in Kitsumi", or Share) is used only to open Look up on the phone. It is sent nowhere unless you press a lookup that needs an online dictionary.
 - The features listed above that send something (subtitle search, word audio, AI card text, Speak it, live subtitles) send it only after you use them, to the service you chose, and Kitsumi does not keep it. On Google Play's Data safety form these are declared as optional, user-started and processed ephemerally: in-app search history, voice or sound recordings, and other user-generated content.
 
